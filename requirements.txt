@@ -1,0 +1,2 @@
+pyTelegramBotAPI>=4.31.0
+psutil>=7.0.0
