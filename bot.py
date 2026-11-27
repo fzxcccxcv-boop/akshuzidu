@@ -19,7 +19,7 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 # ==========================================
 # CONFIGURATION
 # ==========================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9071346261:AAFovrA46zYTusm0gqW-1Qz8YoQ7kdLFfzM")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9274790969:AAHonYeQipK_D0xCZDv7o9SoTCJ-MYezpto")
 OWNER_ID = int(os.environ.get("OWNER_ID", "8684812026"))  # Replace with your numeric Telegram User ID
 WEB_PORT = int(os.environ.get("PORT", "8080"))
 
